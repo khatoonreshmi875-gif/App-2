@@ -5,7 +5,6 @@ import TempAndDetails from "./component/TempAndDetails";
 import TimeAndLocation from "./component/TimeAndLocation";
 import TopButtons from "./component/TopButtons";
 import getWeatherData from "./services/WeatherService";
-import toast from "react-hot-toast";
 
 function App() {
   const [query, setquery] = useState({ q: "kolkata" });
