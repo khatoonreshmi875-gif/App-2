@@ -20,10 +20,7 @@ function App() {
   useEffect(() => {
     getWeather();
   }, [query, units]);
-  useEffect(() => {
-    const msg = query.q ? query.q : "current location";
-    toast(`Fetching weather data for ${msg}`);
-  }, []);
+  
 
   const iconCode = weather?.icon?.match(/\/(\w{3})@/)?.[1] || "";
 

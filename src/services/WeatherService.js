@@ -73,7 +73,7 @@ const formatForecastweather = (secs, offset, data) => {
       icon: iconUrlFromCode(f.weather[0].icon),
       data: f.dt_txt,
     }));
-  return { hourly,daily };
+  return { hourly, daily };
 };
 // const getFormatWeatherData = async (searchParams) => {
 //   const formattedCurrentWeather = await getWeatherData(

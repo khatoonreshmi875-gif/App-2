@@ -3,8 +3,7 @@ import { DiCreativecommons } from "react-icons/di";
 import { IoSearchOutline } from "react-icons/io5";
 import { MdMyLocation } from "react-icons/md";
 import { useGeolocated } from "react-geolocated";
-import { MapContainer, TileLayer, Marker, Popup } from "react-leaflet";
-import "leaflet/dist/leaflet.css";
+
 
 const Input = ({ setquery, setUnits, isNight, query }) => {
   const [city, setcity] = useState("");
