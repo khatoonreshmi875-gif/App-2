@@ -33,7 +33,7 @@ const TopButtons = ({ setquery, isNight }) => {
       </div>
       <div
         className={` sm:flex  justify-between  font-bold px-4 pt-4 font-serif    sm:flex-row ${
-          isOpen ? "hidden" : "flex  flex-col bg-white/20"
+          isOpen ? "hidden" : "flex  flex-col bg-white/20 sm:bg-transparent "
         } `}
       >
         {cities.map((city) => (

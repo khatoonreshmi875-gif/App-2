@@ -98,7 +98,7 @@ function App() {
         }}
         className={` h-fit overflow-hidden mb-0 pb-0
           
-          text-black bg-cover  ${isNight ? "text-white" : "text-black"}`}
+          text-black bg-cover  ${isNight ? "text-white" : isRain ? "text-white ":"text-black"}`}
       >
         <div
           className={` ${

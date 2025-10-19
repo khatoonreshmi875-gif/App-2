@@ -88,7 +88,7 @@ const TempAndDetails = ({
           />
         </div>
         <div className="text-[3rem] font-[Geometric] font-bold sm:text-[5rem] py-10 sm:py-1 ">
-          {" "}
+          
           {temp ? `${Number(temp).toFixed(0)}°` : "--°"}
           {units === "metric" ? "C" : "F"}
         </div>
@@ -104,7 +104,7 @@ const TempAndDetails = ({
         </div>
       </div>
       <div
-        className={`flex flex-col font-medium items-center  sm:justify-center space-y-4 space-x-4 my-6 font-[Geometric] text-sm sm:text-lg sm:flex-row  md:space-x-17`}
+        className={`flex flex-col font-medium items-center  sm:justify-center space-y-4 space-x-4 my-6 font-[Geometric] text-sm sm:text-lg sm:flex-row sm:space-y-0  md:space-x-17`}
       >
         {HorizontalDetails.map(({ id, Icon, title, value }) => (
           <div

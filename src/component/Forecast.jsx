@@ -7,7 +7,7 @@ const Forecast = ({ title, data,units }) => {
       <div className="flex items-center sm:justify-start  uppercase font-medium  justify-center ">
         {title}
       </div>
-      <hr className="my-1" />
+      <hr className="my-1 text-black" />
       <div className="overflow-x-auto whitespace-nowrap scroll-smooth [&::-webkit-scrollbar]:hidden scrollbar-none">
         <div className="flex sm:justify-between items-center w-full justify-between sm:pb-0 pb-4">
           {data?.map((d, index) => (
