@@ -18,7 +18,9 @@ const formatLocalTime = (
   offset,
   format = "cccc,dd LLL yyyy' | 'hh:mm a"
 ) => {
-  return DateTime.fromSeconds(secs + offset, { zone: "utc" }).toFormat(format);
+  return DateTime.fromSeconds(secs + offset + 360, { zone: "utc" }).toFormat(
+    format
+  );
 };
 const formatCurrrent = (data) => {
   const {
@@ -68,7 +70,8 @@ const formatForecastweather = (secs, offset, data) => {
   const daily = data
     .filter((f) => f.dt_txt.slice(-8) === "00:00:00")
     .map((f) => ({
-      temp: f.main.temp,
+      max_temp: f.main.temp_max,
+      min_temp: f.main.temp_min,
       title: formatLocalTime(f.dt, offset, "cccc"),
       icon: iconUrlFromCode(f.weather[0].icon),
       data: f.dt_txt,

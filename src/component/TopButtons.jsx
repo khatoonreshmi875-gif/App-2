@@ -6,23 +6,23 @@ const TopButtons = ({ setquery, isNight }) => {
   const cities = [
     {
       id: 1,
-      name: "London",
+      name: "Chennai",
     },
     {
       id: 2,
-      name: "Sydney",
+      name: "Hyderabad",
     },
     {
       id: 3,
-      name: "Paris",
+      name: "Kolkata",
     },
     {
       id: 4,
-      name: "Tokyo",
+      name: "Delhi",
     },
     {
       id: 5,
-      name: "Toronto",
+      name: "Mumbai",
     },
   ];
   const [isOpen, setIsOpen] = useState(false);

@@ -6,11 +6,11 @@ const TimeAndLocation = ({
   return (
     <div>
       <div className="flex items-center justify-center my-6">
-        <p className=" sm:text-xl sm:font-normal text-base">
+        <p className=" sm:text-xl sm:font-normal text-base ">
           {formattedLocalTime}
         </p>
       </div>
-      <div className="flex items-center justify-center font-bold  text-2xl font-serif">
+      <div className="flex items-center justify-center font-bold  text-2xl font-serif ">
         <p>
           {name}, {country}
         </p>

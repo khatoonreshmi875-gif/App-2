@@ -1,7 +1,6 @@
 import React from "react";
 
-const Forecast = ({ title, data,units }) => {
-  
+const Forecast = ({ title, data, units }) => {
   return (
     <div>
       <div className="flex items-center sm:justify-start  uppercase font-medium  justify-center ">
@@ -24,8 +23,12 @@ const Forecast = ({ title, data,units }) => {
                 className="w-12 sm:w-20 my-1"
               />
               <p className="font-[Geometric] font-medium sm:text-xl text-sm">
-                {" "}
-                {d.temp ? `${Number(d.temp).toFixed(0)}°` : "--°"}
+                {d.temp ? `${Number(d.temp).toFixed(0)}°` : ""}
+                {d.max_temp && d.min_temp
+                  ? `${Number(d.max_temp).toFixed(0)}°`
+                   
+                  : ""}
+
                 {units === "metric" ? "C" : "F"}
               </p>
             </div>

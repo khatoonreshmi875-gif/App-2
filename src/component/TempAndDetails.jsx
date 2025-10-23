@@ -69,11 +69,7 @@ const TempAndDetails = ({
       value: `${Number(temp_min).toFixed()}°${units === "metric" ? "C" : "F"}`,
     },
   ];
-  const arr = {
-    "01d": "/sun.webp",
-    "01n": "/moon1.png",
-    "50n": "/haze.jpg",
-  };
+ 
   return (
     <>
       <div className="flex justify-center text-blue-300 text-lg font-normal mt-3 font-[Geometric] ">

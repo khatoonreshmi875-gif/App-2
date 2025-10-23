@@ -15,7 +15,7 @@ function App() {
     const res = await getWeatherData({ ...query, units });
 
     setWeather(res);
-    console.log(res);
+    
   };
   useEffect(() => {
     getWeather();
@@ -98,7 +98,9 @@ function App() {
         }}
         className={` h-fit overflow-hidden mb-0 pb-0
           
-          text-black bg-cover  ${isNight ? "text-white" : isRain ? "text-white ":"text-black"}`}
+          text-black bg-cover  ${
+            isNight ? "text-white" : isRain ? "text-white " : "text-black"
+          }`}
       >
         <div
           className={` ${
@@ -111,13 +113,18 @@ function App() {
         >
           <TopButtons setquery={setquery} />
 
-          <Input setquery={setquery} setUnits={setUnits} isNight={isNight} />
+          <Input
+            setquery={setquery}
+            setUnits={setUnits}
+            isNight={isNight}
+            isRain={isRain}
+          />
         </div>
         {weather && (
           <>
             <div className={` bg-white/1 backdrop-blur-[1px] `}>
               <TimeAndLocation weather={weather} />
-              <TempAndDetails weather={weather} units={units} isRain={isRain} />
+              <TempAndDetails weather={weather} units={units}  />
             </div>
             <div
               className={`  rounded-2xl pt-3 ${
